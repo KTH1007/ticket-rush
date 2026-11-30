@@ -10,7 +10,7 @@
 
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     container_name: tr-postgres
     mem_limit: 1g
     environment:
